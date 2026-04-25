@@ -1,0 +1,13 @@
+EDSR/data/
+EDSR/venv/
+EDSR/.env/
+EDSR/env/
+EDSR/__pycache__/
+EDSR/node_modules/
+
+SISR/data/
+SISR/venv/
+SISR/.env/
+SISR/env/
+SISR/__pycache__/
+SISR/node_modules/

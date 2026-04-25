@@ -1,0 +1,19 @@
+{
+  "name": "linear_baseline_cifar10_32",
+  "out_mode": "linear",
+  "n_channels": 128,
+  "n_res_blocks": 4,
+  "bm": true,
+  "pool": true,
+  "dropout": false,
+  "optimizer_name": "sgd",
+  "lr": 0.1,
+  "weight_decay": 0.0,
+  "momentum": 0.9,
+  "res_scale": 1.0,
+  "img_res": 32,
+  "batch_size": 16,
+  "patch_size": 32,
+  "epochs": 20,
+  "linear_vector_order": "chw"
+}

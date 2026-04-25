@@ -1,0 +1,23 @@
+{
+  "name": "upsample_0020",
+  "out_mode": "upsample",
+  "n_channels": 32,
+  "n_res_blocks": 4,
+  "bm": true,
+  "pool": true,
+  "dropout": true,
+  "optimizer_name": "adam",
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "momentum": 0.9,
+  "res_scale": 1.0,
+  "img_res": 32,
+  "batch_size": 16,
+  "patch_size": 96,
+  "epochs": 20,
+  "dataset_kind_resolved": "div2k",
+  "num_train_samples": 800,
+  "num_valid_samples": 100,
+  "psnr": 24.179463195800782,
+  "ssim": 0.7248447680473328
+}
