@@ -1,13 +1,1 @@
-EDSR/data/
-EDSR/venv/
-EDSR/.env/
-EDSR/env/
-EDSR/__pycache__/
-EDSR/node_modules/
-
-SISR/data/
-SISR/venv/
-SISR/.env/
-SISR/env/
-SISR/__pycache__/
-SISR/node_modules/
+(report_SISR.txt is a text file that appears to be a source/config file, not a build artifact, dependency, or temp file, so no ignores are needed)
